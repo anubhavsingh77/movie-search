@@ -1,0 +1,33 @@
+.details-card{
+    position: fixed;
+    z-index: 10;
+    color: white;
+    height: 75vh;
+    top:50%;
+    left: 50%;
+    width: 70%;
+    max-width: 1000px;
+    transform: translate(-50%,-50%);
+
+    background-color: rgb(33, 31, 31);
+    
+
+    
+}
+.details{
+    display: grid;
+    margin-top: 15px;
+    margin-left: 15px;
+    margin-right: 15px;
+
+    grid-template-columns: 1fr 4fr;
+}
+.details-img{
+    height: 200px;
+    margin-left: 15px;
+    margin-top: 15px;
+    border-radius: 10px;
+}
+.para-container{
+    margin-left: 8px;
+}
